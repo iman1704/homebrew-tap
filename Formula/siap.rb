@@ -1,9 +1,9 @@
 class Siap < Formula
   desc "Opinionated Taskwarrior TUI"
   homepage "https://github.com/iman1704/siap"
-  url "https://github.com/iman1704/siap/releases/download/v0.1.1/siap-v0.1.1-macos-arm64.tar.gz"
-  version "0.1.1"
-  sha256 "a9e74fe0b782081e4e3701403c482a63a8c6818369697603d70aca5e8b7b3269"
+  url "https://github.com/iman1704/siap/releases/download/v0.1.2/siap-v0.1.2-macos-arm64.tar.gz"
+  version "0.1.2"
+  sha256 "11c1f6e183a719890937f00a1e9091f11a359608056b1773b1a81abd15fcb628"
   license "MIT"
 
   depends_on "task"
