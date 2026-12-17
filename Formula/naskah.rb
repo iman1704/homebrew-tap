@@ -1,7 +1,7 @@
 class Naskah < Formula
   desc "TUI markdown note browser"
   homepage "https://github.com/iman1704/naskah"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   livecheck do
@@ -11,19 +11,19 @@ class Naskah < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/iman1704/naskah/releases/download/v0.1.0/naskah-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ed8482c6125d5b4ab7220bf261d07a17375a496742d713588987f12416241f35"
+      url "https://github.com/iman1704/naskah/releases/download/v0.2.0/naskah-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c395ef5cc55d96497767d7eb29034d6ce4dfe2d64425a4c1b406ab83d8c13f71"
     else
-      url "https://github.com/iman1704/naskah/releases/download/v0.1.0/naskah-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "688040cbae044054b7f956c2f310af8a5a518608fb4d486047a9fd17037053b7"
+      url "https://github.com/iman1704/naskah/releases/download/v0.2.0/naskah-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7b23e6496bf36f9dbefd55dce16fca7e6571ddbeacadbfdaf5ba5e0cc669010c"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/iman1704/naskah/releases/download/v0.1.0/naskah-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "db20f714eb47b687a06575c66fe1bdcb6505073a84b3469bffd8e4e5fd584699"
+      url "https://github.com/iman1704/naskah/releases/download/v0.2.0/naskah-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3594f6f0edbf2a0965ba69899ef845173f55576ef3a824bd0724179dfce03510"
     else
-      url "https://github.com/iman1704/naskah/releases/download/v0.1.0/naskah-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4e222fec34fd0ccda7ee068d4b5c2040a61768ed75b6ef514e2518e82c65a931"
+      url "https://github.com/iman1704/naskah/releases/download/v0.2.0/naskah-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "77a8a459aa8c24731ff69a5fb76ebefbd8688b5ca061225454853edfb59a81b2"
     end
   else
     odie "Naskah supports macOS and Linux only."
