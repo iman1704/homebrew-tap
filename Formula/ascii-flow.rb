@@ -1,8 +1,8 @@
 class AsciiFlow < Formula
   desc "ASCII ocean screensaver: fish schools hunted by ASCII sharks"
   homepage "https://github.com/iman1704/ascii-flow"
-  url "https://github.com/iman1704/ascii-flow/archive/refs/tags/v0.0.3.tar.gz"
-  sha256 "e621ad90af0e2511f7d485df2d2e4fc3f2f56f9de85aaa6b1bfcb2d7aa52d0a2"
+  url "https://github.com/iman1704/ascii-flow/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "5c9703ef50907d443edd4202e62248f2cd616b50e46f55fc702b7641c2f66dd1"
   license "MIT"
 
   depends_on "go" => :build
